@@ -61,7 +61,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -137,7 +137,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 105-item05_0
+      name: 105-item05_0_0
       rect:
         serializedVersion: 2
         x: 0
@@ -159,7 +159,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_1
+      name: 105-item05_1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -181,7 +181,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_2
+      name: 105-item05_0_1
       rect:
         serializedVersion: 2
         x: 32
@@ -203,7 +203,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_3
+      name: 105-item05_0_2
       rect:
         serializedVersion: 2
         x: 64
@@ -225,7 +225,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_4
+      name: 105-item05_0_3
       rect:
         serializedVersion: 2
         x: 96
@@ -247,7 +247,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_5
+      name: 105-item05_2_0
       rect:
         serializedVersion: 2
         x: 0
@@ -269,12 +269,12 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_6
+      name: 105-item05_2_1
       rect:
         serializedVersion: 2
-        x: 31
+        x: 32
         y: 32
-        width: 33
+        width: 32
         height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -282,54 +282,54 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cede626e4e1266b10800000000000000
-      internalID: 1974302753646112236
+      spriteID: 58825b385d7018049b0bf21d8ee3d06c
+      internalID: 947213937
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_7
+      name: 105-item05_2_2
       rect:
         serializedVersion: 2
-        x: 65
-        y: 35
-        width: 29
-        height: 27
+        x: 64
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9c9e781f25bf313e0800000000000000
-      internalID: -2084045868884301367
+      spriteID: 0d834ce45e93d1f4da1e6251cb32a740
+      internalID: -1822069360
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 105-item05_8
+      name: 105-item05_2_3
       rect:
         serializedVersion: 2
-        x: 95
-        y: 31
-        width: 33
-        height: 34
+        x: 96
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7fd8a5afac5b1c870800000000000000
-      internalID: 8701435838444768759
+      spriteID: 0456184776dfd934fbc0558ad69c212e
+      internalID: 1802563993
       vertices: []
       indices: 
       edges: []
@@ -338,7 +338,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a004f3a25599b2944b1474a3b03af4d2
     internalID: 0
     vertices: []
     indices: 
@@ -348,15 +348,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      105-item05_0: -8825711707873969095
-      105-item05_1: -8087836947663918056
-      105-item05_2: 926991628272364155
-      105-item05_3: 2407707613071617236
-      105-item05_4: -8142817448394224136
-      105-item05_5: 2783665954745642494
-      105-item05_6: 1974302753646112236
-      105-item05_7: -2084045868884301367
-      105-item05_8: 8701435838444768759
+      105-item05_0_0: -8825711707873969095
+      105-item05_0_1: 926991628272364155
+      105-item05_0_2: 2407707613071617236
+      105-item05_0_3: -8142817448394224136
+      105-item05_1_0: -8087836947663918056
+      105-item05_2_0: 2783665954745642494
+      105-item05_2_1: 947213937
+      105-item05_2_2: -1822069360
+      105-item05_2_3: 1802563993
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

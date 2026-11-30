@@ -64,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -78,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -140,221 +140,353 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 011-Braver01_0
+      name: 011-Braver01_0_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 99
-        width: 128
-        height: 33
+        y: 100
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1206c17f375548070800000000000000
-      internalID: 8107699185729167393
+      spriteID: 20816fbe53554354dac8ce2e4e345330
+      internalID: 1389486354
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 011-Braver01_1
-      rect:
-        serializedVersion: 2
-        x: 7
-        y: 66
-        width: 19
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8a2f8260ae3a2af70800000000000000
-      internalID: 9197093614564995752
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 011-Braver01_2
+      name: 011-Braver01_0_1
       rect:
         serializedVersion: 2
         x: 32
-        y: 66
+        y: 100
         width: 32
-        height: 34
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 359dcc786fb99f750800000000000000
-      internalID: 6339269433643293011
+      spriteID: ce3d3b907b07f3442b0e873d18201977
+      internalID: -1761836328
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 011-Braver01_3
+      name: 011-Braver01_0_2
       rect:
         serializedVersion: 2
-        x: 71
-        y: 66
-        width: 19
-        height: 34
+        x: 64
+        y: 100
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 76c7c8e4234727e30800000000000000
-      internalID: 4499786737111563367
+      spriteID: d6642e986649f4c46bff47b3a60de4f9
+      internalID: -1562782853
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 011-Braver01_4
+      name: 011-Braver01_0_3
       rect:
         serializedVersion: 2
         x: 96
-        y: 66
+        y: 100
         width: 32
-        height: 34
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b6109b221c5a7c450800000000000000
-      internalID: 6109033668481188203
+      spriteID: c5dc730c8b5b48045b78509ff544dbcb
+      internalID: -1033290718
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 011-Braver01_5
+      name: 011-Braver01_1_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 128
-        height: 34
+        y: 67
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 78c0a4575953e5460800000000000000
-      internalID: 7232276967637781639
+      spriteID: 39d28325311fae949b648994a94a2e6b
+      internalID: -1346579117
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 011-Braver01_6
-      rect:
-        serializedVersion: 2
-        x: 7
-        y: 33
-        width: 19
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce8c91d35c129ec60800000000000000
-      internalID: 7847840956687173868
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 011-Braver01_7
+      name: 011-Braver01_1_1
       rect:
         serializedVersion: 2
         x: 32
-        y: 33
+        y: 67
         width: 32
-        height: 34
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3bca2479218bcd820800000000000000
-      internalID: 2944430646380113075
+      spriteID: 7dcb126894fd03642aadb91cad1715c1
+      internalID: 591457506
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 011-Braver01_8
+      name: 011-Braver01_1_2
       rect:
         serializedVersion: 2
-        x: 71
-        y: 33
-        width: 19
-        height: 34
+        x: 64
+        y: 67
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a87dc33b513d64120800000000000000
-      internalID: 2397835941776250762
+      spriteID: 1c42ac40c0a1c5141bf141f879a18d0d
+      internalID: -1507292965
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 011-Braver01_9
+      name: 011-Braver01_1_3
       rect:
         serializedVersion: 2
         x: 96
-        y: 33
+        y: 67
         width: 32
-        height: 34
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0885aa0811414c260800000000000000
-      internalID: 7116835376557873280
+      spriteID: f387ca15a374a484cabb06159045dc4d
+      internalID: -607172212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150bee6d98b3ff342ae51ff99dcba45e
+      internalID: 991556791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 34
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c6f03caee994d4aac80827654f4832
+      internalID: 1388853821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_2_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 34
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 232b69fde66f572489001be7130dbdce
+      internalID: 827005101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_2_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 34
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef8ff264b7a49944afca2e2a0db8174
+      internalID: 864876607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47597a33460a58c4b9573a3f7942dc8d
+      internalID: 2127407176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_3_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab57c5dc7a13dd840a9b3653645929b1
+      internalID: 744045051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_3_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1f092d618eaf74418744b2d248559d5
+      internalID: 1448768775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 011-Braver01_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ec3e542c125ac46ac97d8068f75ee9
+      internalID: -1454593002
       vertices: []
       indices: 
       edges: []
@@ -363,7 +495,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 99d426a43bbb6a147b9a3dfd2fbdeeef
     internalID: 0
     vertices: []
     indices: 
@@ -373,16 +505,22 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      011-Braver01_0: 8107699185729167393
-      011-Braver01_1: 9197093614564995752
-      011-Braver01_2: 6339269433643293011
-      011-Braver01_3: 4499786737111563367
-      011-Braver01_4: 6109033668481188203
-      011-Braver01_5: 7232276967637781639
-      011-Braver01_6: 7847840956687173868
-      011-Braver01_7: 2944430646380113075
-      011-Braver01_8: 2397835941776250762
-      011-Braver01_9: 7116835376557873280
+      011-Braver01_0_0: 1389486354
+      011-Braver01_0_1: -1761836328
+      011-Braver01_0_2: -1562782853
+      011-Braver01_0_3: -1033290718
+      011-Braver01_1_0: -1346579117
+      011-Braver01_1_1: 591457506
+      011-Braver01_1_2: -1507292965
+      011-Braver01_1_3: -607172212
+      011-Braver01_2_0: 991556791
+      011-Braver01_2_1: 1388853821
+      011-Braver01_2_2: 827005101
+      011-Braver01_2_3: 864876607
+      011-Braver01_3_0: 2127407176
+      011-Braver01_3_1: 744045051
+      011-Braver01_3_2: 1448768775
+      011-Braver01_3_3: -1454593002
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

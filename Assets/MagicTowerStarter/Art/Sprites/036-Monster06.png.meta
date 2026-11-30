@@ -67,7 +67,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -81,7 +81,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -143,243 +143,353 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 036-Monster06_0
+      name: 036-Monster06_0_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 95
+        y: 96
         width: 32
-        height: 33
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a955f2c63a99f4250800000000000000
-      internalID: 5931128161443992986
+      spriteID: 960cfe075dc9de546be55e2f6aa5a057
+      internalID: 1097869464
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 63
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bffc9ec864c215180800000000000000
-      internalID: -9128466288179818501
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 036-Monster06_2
+      name: 036-Monster06_0_1
       rect:
         serializedVersion: 2
         x: 32
-        y: 95
+        y: 96
         width: 32
-        height: 33
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0dc0d4787be60fe50800000000000000
-      internalID: 6841089568503827664
+      spriteID: c9c6ffbed7b07f7419be9c04d20813ae
+      internalID: 414979825
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_3
+      name: 036-Monster06_0_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a493f58bb566b9e46b198395bed16315
+      internalID: -978081220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 036-Monster06_0_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e54ff2a23af5aca49aa0e04b1845a11a
+      internalID: -957094679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 036-Monster06_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c028a4368e47034fb4a644fd12fd834
+      internalID: -1396870483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 036-Monster06_1_1
       rect:
         serializedVersion: 2
         x: 32
-        y: 63
+        y: 64
         width: 32
-        height: 33
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 37659b92fb7de6c60800000000000000
-      internalID: 7813419619573126771
+      spriteID: df6e6cc7362fdba488892d84d5a588b9
+      internalID: 2065585263
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_4
+      name: 036-Monster06_1_2
       rect:
         serializedVersion: 2
         x: 64
-        y: 95
+        y: 64
         width: 32
-        height: 33
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e67fc2abc2169c120800000000000000
-      internalID: 2434583918300428142
+      spriteID: 6766a491536023347a4a6a3bba5dab38
+      internalID: -414800669
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_5
+      name: 036-Monster06_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c58a8645f4bbbd44aaa032d9d82c91df
+      internalID: -2063855164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 036-Monster06_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a41f223ac64cd864fb4282f0809df27a
+      internalID: -1754217507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 036-Monster06_2_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ea25d80bdef50b4b83488d1b22a694a
+      internalID: 519773081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 036-Monster06_2_2
       rect:
         serializedVersion: 2
         x: 64
-        y: 63
+        y: 32
         width: 32
-        height: 33
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3ba3efd2ddeb9e8f0800000000000000
-      internalID: -510667225561154893
+      spriteID: ca6542f17a20d774f9c3276a8b9f076a
+      internalID: 995481592
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_6
+      name: 036-Monster06_2_3
       rect:
         serializedVersion: 2
         x: 96
-        y: 95
+        y: 32
         width: 32
-        height: 33
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b4eb109c6134e29d0800000000000000
-      internalID: -2797224553409823157
+      spriteID: ab595b341c6d15a41931b4630016cccb
+      internalID: -1885892274
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_7
-      rect:
-        serializedVersion: 2
-        x: 96
-        y: 63
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 203c59f2b94997920800000000000000
-      internalID: 2988583221976220418
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 036-Monster06_8
+      name: 036-Monster06_3_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 32
-        height: 64
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3542d22ea4ab29760800000000000000
-      internalID: 7463232363291288659
+      spriteID: f2853cd375fd16c4398ee59e80b7462f
+      internalID: 32935619
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_9
+      name: 036-Monster06_3_1
       rect:
         serializedVersion: 2
-        x: 31
+        x: 32
         y: 0
-        width: 33
-        height: 64
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ac311485c1bc34980800000000000000
-      internalID: -8555771544473627702
+      spriteID: 4d0d5fce64a48d54d89e6d01c04cdaa4
+      internalID: 1005253031
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 036-Monster06_10
+      name: 036-Monster06_3_2
       rect:
         serializedVersion: 2
-        x: 63
+        x: 64
         y: 0
-        width: 65
-        height: 64
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa9a41948aaec5970800000000000000
-      internalID: 8745122584948156842
+      spriteID: 5e79499702ccc0547b78eec7529c7be3
+      internalID: 1649102039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 036-Monster06_3_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d34e58a0183ed348a163895c0469673
+      internalID: -243649044
       vertices: []
       indices: 
       edges: []
@@ -388,7 +498,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ff2dd4e08a16fa347b63c36188462903
     internalID: 0
     vertices: []
     indices: 
@@ -398,17 +508,22 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      036-Monster06_0: 5931128161443992986
-      036-Monster06_1: -9128466288179818501
-      036-Monster06_10: 8745122584948156842
-      036-Monster06_2: 6841089568503827664
-      036-Monster06_3: 7813419619573126771
-      036-Monster06_4: 2434583918300428142
-      036-Monster06_5: -510667225561154893
-      036-Monster06_6: -2797224553409823157
-      036-Monster06_7: 2988583221976220418
-      036-Monster06_8: 7463232363291288659
-      036-Monster06_9: -8555771544473627702
+      036-Monster06_0_0: 1097869464
+      036-Monster06_0_1: 414979825
+      036-Monster06_0_2: -978081220
+      036-Monster06_0_3: -957094679
+      036-Monster06_1_0: -1396870483
+      036-Monster06_1_1: 2065585263
+      036-Monster06_1_2: -414800669
+      036-Monster06_1_3: -2063855164
+      036-Monster06_2_0: -1754217507
+      036-Monster06_2_1: 519773081
+      036-Monster06_2_2: 995481592
+      036-Monster06_2_3: -1885892274
+      036-Monster06_3_0: 32935619
+      036-Monster06_3_1: 1005253031
+      036-Monster06_3_2: 1649102039
+      036-Monster06_3_3: -243649044
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
