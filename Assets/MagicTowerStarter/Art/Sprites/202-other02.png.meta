@@ -24,7 +24,7 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
     flipGreenChannel: 0
-  isReadable: 0
+  isReadable: 1
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
@@ -135,7 +135,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_0_1
+      name: 202-other02_1_0
       rect:
         serializedVersion: 2
         x: 32
@@ -157,7 +157,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_0_2
+      name: 202-other02_2_0
       rect:
         serializedVersion: 2
         x: 64
@@ -179,7 +179,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_0_3
+      name: 202-other02_3_0
       rect:
         serializedVersion: 2
         x: 96
@@ -201,7 +201,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_1_0
+      name: 202-other02_0_1
       rect:
         serializedVersion: 2
         x: 0
@@ -245,7 +245,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_1_2
+      name: 202-other02_2_1
       rect:
         serializedVersion: 2
         x: 64
@@ -267,7 +267,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_1_3
+      name: 202-other02_3_1
       rect:
         serializedVersion: 2
         x: 96
@@ -289,7 +289,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_2_0
+      name: 202-other02_0_2
       rect:
         serializedVersion: 2
         x: 0
@@ -311,7 +311,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_2_1
+      name: 202-other02_1_2
       rect:
         serializedVersion: 2
         x: 32
@@ -355,7 +355,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_2_3
+      name: 202-other02_3_2
       rect:
         serializedVersion: 2
         x: 96
@@ -377,7 +377,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_3_0
+      name: 202-other02_0_3
       rect:
         serializedVersion: 2
         x: 0
@@ -399,7 +399,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_3_1
+      name: 202-other02_1_3
       rect:
         serializedVersion: 2
         x: 32
@@ -421,7 +421,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 202-other02_3_2
+      name: 202-other02_2_3
       rect:
         serializedVersion: 2
         x: 64
@@ -479,20 +479,20 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       202-other02_0_0: -1120912872
-      202-other02_0_1: -1379795818
-      202-other02_0_2: 283468862
-      202-other02_0_3: 1811163676
-      202-other02_1_0: -1246367254
+      202-other02_0_1: -1246367254
+      202-other02_0_2: -510715600
+      202-other02_0_3: -501785215
+      202-other02_1_0: -1379795818
       202-other02_1_1: -374055969
-      202-other02_1_2: -450842337
-      202-other02_1_3: -868967401
-      202-other02_2_0: -510715600
-      202-other02_2_1: 1742664822
+      202-other02_1_2: 1742664822
+      202-other02_1_3: 494943208
+      202-other02_2_0: 283468862
+      202-other02_2_1: -450842337
       202-other02_2_2: 780551400
-      202-other02_2_3: -73206837
-      202-other02_3_0: -501785215
-      202-other02_3_1: 494943208
-      202-other02_3_2: 186699493
+      202-other02_2_3: 186699493
+      202-other02_3_0: 1811163676
+      202-other02_3_1: -868967401
+      202-other02_3_2: -73206837
       202-other02_3_3: -1447229816
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

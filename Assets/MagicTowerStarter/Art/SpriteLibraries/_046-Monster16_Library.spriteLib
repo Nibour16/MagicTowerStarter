@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: 046-Monster16_0
+    m_Hash: 868608130
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 046-Monster16_0_0
+      m_Hash: 1028079758
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1853244319, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_0_1
+      m_Hash: 171995160
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 865178749, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_0_2
+      m_Hash: 323559842
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2107010483, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_0_3
+      m_Hash: 609095988
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1998606997, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 046-Monster16_1
+    m_Hash: 79878164
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 046-Monster16_1_0
+      m_Hash: 1015360185
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2139880242, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_1_1
+      m_Hash: 193075759
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -343718192, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_1_2
+      m_Hash: 311118741
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1139348403, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_1_3
+      m_Hash: 629963523
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1055752325, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 046-Monster16_2
+    m_Hash: 499878318
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 046-Monster16_2_0
+      m_Hash: 1053005024
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1426240103, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_2_1
+      m_Hash: 163882102
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 68498221, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_2_2
+      m_Hash: 281933260
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 989098761, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_2_3
+      m_Hash: 667600218
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1726945189, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 046-Monster16_3
+    m_Hash: 718059832
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 046-Monster16_3_0
+      m_Hash: 1057095383
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -364123880, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_3_1
+      m_Hash: 134663745
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -969827303, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_3_2
+      m_Hash: 286236667
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -527596255, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    - m_Name: 046-Monster16_3_3
+      m_Hash: 638103405
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1866751528, guid: dc518e02549bfd64f8b2a14d3d57386b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639322589450658599
+  m_Version: 1

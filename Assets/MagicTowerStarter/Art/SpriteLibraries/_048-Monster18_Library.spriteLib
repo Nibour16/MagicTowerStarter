@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: 048-Monster18_0
+    m_Hash: 62769464
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 048-Monster18_0_0
+      m_Hash: 788850330
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1692030191, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    - m_Name: 048-Monster18_0_1
+      m_Hash: 402904588
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1360796528, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    - m_Name: 048-Monster18_0_2
+      m_Hash: 17467318
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 694550492, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 048-Monster18_1
+    m_Hash: 884668846
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 048-Monster18_1_0
+      m_Hash: 784764077
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 69787267, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    - m_Name: 048-Monster18_1_1
+      m_Hash: 432127035
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 764590996, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    - m_Name: 048-Monster18_1_2
+      m_Hash: 13168001
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1482716795, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 048-Monster18_2
+    m_Hash: 766748692
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 048-Monster18_2_0
+      m_Hash: 746599156
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 141909980, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    - m_Name: 048-Monster18_2_1
+      m_Hash: 461832802
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 236679774, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    - m_Name: 048-Monster18_2_2
+      m_Hash: 42882008
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1825492553, guid: 58c51ee888d837f44872a56660670ec9, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639322589450683843
+  m_Version: 1

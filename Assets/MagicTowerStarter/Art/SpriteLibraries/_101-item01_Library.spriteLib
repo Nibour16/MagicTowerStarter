@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: 101-item01_0
+    m_Hash: 148643686
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 101-item01_0_0
+      m_Hash: 613198528
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1652030418, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_0_1
+      m_Hash: 327916118
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -436184099, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_0_2
+      m_Hash: 176344044
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1434985070, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_0_3
+      m_Hash: 1032190842
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -16717127, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 101-item01_1
+    m_Hash: 1071329264
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 101-item01_1_0
+      m_Hash: 625918199
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -290716790, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_1_1
+      m_Hash: 306835553
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2013968389, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_1_2
+      m_Hash: 188785115
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1376610899, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_1_3
+      m_Hash: 1011323213
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2077316396, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 101-item01_2
+    m_Hash: 651329098
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 101-item01_2_0
+      m_Hash: 654868142
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 379525390, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_2_1
+      m_Hash: 269438520
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -188087734, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_2_2
+      m_Hash: 151396226
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1260700338, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_2_3
+      m_Hash: 1040264980
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -430668854, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 101-item01_3
+    m_Hash: 299192028
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 101-item01_3_0
+      m_Hash: 650777753
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4443903963702946032, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_3_1
+      m_Hash: 298656783
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1251871950, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_3_2
+      m_Hash: 147092917
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1042283577, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    - m_Name: 101-item01_3_3
+      m_Hash: 1069761827
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 440146382, guid: 51e86f343961d654e9fe5afe1296c1d2, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639322589450760396
+  m_Version: 1

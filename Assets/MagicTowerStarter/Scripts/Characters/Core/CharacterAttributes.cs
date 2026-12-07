@@ -9,7 +9,7 @@ public enum MotaAttributeType
 }
 
 [CreateAssetMenu(
-    fileName = "New Character", menuName = "Scriptable Objects/Mota Game Starter/Character Attributes")]
+    fileName = "New Character", menuName = "Mota Game Starter SO/Character Attributes")]
 public class CharacterAttributes : ScriptableObject
 {   
     #region Keep track of all base attributes
