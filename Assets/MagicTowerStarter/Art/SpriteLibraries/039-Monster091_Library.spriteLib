@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: 0
+    m_Hash: 886824737
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: (0, 0)
+      m_Hash: 876701319
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1354421222, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    - m_Name: (0, 1)
+      m_Hash: 760895430
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -929570578, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    - m_Name: (0, 2)
+      m_Hash: 108463109
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1304588178, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    - m_Name: (0, 3)
+      m_Hash: 527185220
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -219569377, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  - m_Name: 1
+    m_Hash: 64810935
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: (1, 0)
+      m_Hash: 153177911
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1426281829, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    - m_Name: (1, 1)
+      m_Hash: 272268918
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2083083746, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    - m_Name: (1, 2)
+      m_Hash: 991374773
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -204118100, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    - m_Name: (1, 3)
+      m_Hash: 571219188
+      m_Sprite: {fileID: 0}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1401498792, guid: d78c8fb538b28884c9899e01b5da49ee, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 0
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639323261040994907
+  m_Version: 1

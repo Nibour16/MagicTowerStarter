@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 204-other04_0_0
+      name: (0, 0)
       rect:
         serializedVersion: 2
         x: 0
@@ -135,7 +135,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_1_0
+      name: (1, 0)
       rect:
         serializedVersion: 2
         x: 32
@@ -157,7 +157,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_2_0
+      name: (2, 0)
       rect:
         serializedVersion: 2
         x: 64
@@ -179,7 +179,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_3_0
+      name: (3, 0)
       rect:
         serializedVersion: 2
         x: 96
@@ -201,7 +201,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_0_1
+      name: (0, 1)
       rect:
         serializedVersion: 2
         x: 0
@@ -223,7 +223,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_1_1
+      name: (1, 1)
       rect:
         serializedVersion: 2
         x: 32
@@ -245,7 +245,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_2_1
+      name: (2, 1)
       rect:
         serializedVersion: 2
         x: 64
@@ -267,7 +267,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_3_1
+      name: (3, 1)
       rect:
         serializedVersion: 2
         x: 96
@@ -289,7 +289,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_0_2
+      name: (0, 2)
       rect:
         serializedVersion: 2
         x: 0
@@ -311,7 +311,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_1_2
+      name: (1, 2)
       rect:
         serializedVersion: 2
         x: 32
@@ -333,7 +333,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_2_2
+      name: (2, 2)
       rect:
         serializedVersion: 2
         x: 64
@@ -355,7 +355,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_3_2
+      name: (3, 2)
       rect:
         serializedVersion: 2
         x: 96
@@ -377,7 +377,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_0_3
+      name: (0, 3)
       rect:
         serializedVersion: 2
         x: 0
@@ -399,7 +399,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_1_3
+      name: (1, 3)
       rect:
         serializedVersion: 2
         x: 32
@@ -421,7 +421,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_2_3
+      name: (2, 3)
       rect:
         serializedVersion: 2
         x: 64
@@ -443,7 +443,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 204-other04_3_3
+      name: (3, 3)
       rect:
         serializedVersion: 2
         x: 96
@@ -478,22 +478,22 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      204-other04_0_0: 520565335
-      204-other04_0_1: -644812391
-      204-other04_0_2: 875726552
-      204-other04_0_3: -43059837
-      204-other04_1_0: 1321420655
-      204-other04_1_1: -977132505
-      204-other04_1_2: -323257384
-      204-other04_1_3: 1006347374
-      204-other04_2_0: -1153198435
-      204-other04_2_1: -367198670
-      204-other04_2_2: 939231998
-      204-other04_2_3: -450597283
-      204-other04_3_0: -397773739
-      204-other04_3_1: 209841101
-      204-other04_3_2: 1158308683
-      204-other04_3_3: 1183827831
+      (0, 0): 520565335
+      (0, 1): -644812391
+      (0, 2): 875726552
+      (0, 3): -43059837
+      (1, 0): 1321420655
+      (1, 1): -977132505
+      (1, 2): -323257384
+      (1, 3): 1006347374
+      (2, 0): -1153198435
+      (2, 1): -367198670
+      (2, 2): 939231998
+      (2, 3): -450597283
+      (3, 0): -397773739
+      (3, 1): 209841101
+      (3, 2): 1158308683
+      (3, 3): 1183827831
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

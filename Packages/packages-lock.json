@@ -17,16 +17,16 @@
         "com.unity.2d.tilemap.extras": "8.0.3",
         "com.unity.2d.tooling": "3.0.1"
       },
-      "hash": "ef4b5a9d45036b7cdbd141458c00dfc7f00fc094"
+      "hash": "4c1d5e5bf0b538b58568dc746ac0a4ae034a3d87"
     },
     "com.nibour.unity-game-starter_2d-extension": {
       "version": "https://github.com/Nibour16/UnityGameStarter.git?path=/Packages/com.nibour.unity-game-starter_2d-extension",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.nibour.unity-game-starter": "0.5.3"
+        "com.nibour.unity-game-starter": "0.5.4"
       },
-      "hash": "81f3828888fdb05e13239e8bf2a87313730a3770"
+      "hash": "4c1d5e5bf0b538b58568dc746ac0a4ae034a3d87"
     },
     "com.unity.2d.animation": {
       "version": "15.1.0",
