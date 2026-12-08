@@ -14,15 +14,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_labelHash
-      value: 5.305002e-18
+      value: 0.00000018011825
       objectReference: {fileID: 0}
     - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_SpriteHash
-      value: 687478112
+      value: 821154414
       objectReference: {fileID: 0}
     - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_CategoryHash
-      value: 2.200605e-25
+      value: 0.00000040954276
       objectReference: {fileID: 0}
     - target: {fileID: 3387071405838880130, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: stat
@@ -75,7 +75,7 @@ PrefabInstance:
     - target: {fileID: 8009161131862895350, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -1303596225, guid: ace2c38c3e09e4e4593a057d1afabdca, type: 3}
+      objectReference: {fileID: 2021144641, guid: ace2c38c3e09e4e4593a057d1afabdca, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -102,4 +102,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrary
   m_Library: []
-  m_SpriteLibraryAsset: {fileID: 0}
+  m_SpriteLibraryAsset: {fileID: 7108339969198208228, guid: 1a0b237d53cdfd4428818a9612d576b7, type: 3}

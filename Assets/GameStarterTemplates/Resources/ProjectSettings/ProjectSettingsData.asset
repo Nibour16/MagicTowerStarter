@@ -42,4 +42,4 @@ MonoBehaviour:
       _vector2IntValue: {x: 0, y: 0}
       _vector3IntValue: {x: 0, y: 0, z: 0}
       _colorValue: {r: 0, g: 0, b: 0, a: 0}
-      _objectValue: {fileID: 11400000, guid: 83d29c2d191082f46a8899c29c3f1960, type: 2}
+      _objectValue: {fileID: 11400000, guid: 938894ca7be164542844c71747b574d4, type: 2}
