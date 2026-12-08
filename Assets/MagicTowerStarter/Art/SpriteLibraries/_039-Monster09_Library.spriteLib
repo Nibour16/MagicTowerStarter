@@ -24,70 +24,30 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: -38673907, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
     - m_Name: 039-Monster09_0_1
       m_Hash: 708644740
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -786097540, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
       m_FromMain: 0
-      m_SpriteOverride: {fileID: -1067953557, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
+      m_SpriteOverride: {fileID: -786097540, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
     - m_Name: 039-Monster09_0_2
       m_Hash: 859070014
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -189015866, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
       m_FromMain: 0
-      m_SpriteOverride: {fileID: 1607365727, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
+      m_SpriteOverride: {fileID: -189015866, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
     - m_Name: 039-Monster09_0_3
       m_Hash: 70479528
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 409643258, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
       m_FromMain: 0
-      m_SpriteOverride: {fileID: -1448622744, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_4
-      m_Hash: 441973515
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1772046699, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_5
-      m_Hash: 760269725
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1185601755, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_6
-      m_Hash: 878287399
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1127795352, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_7
-      m_Hash: 56535729
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1162313655, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_8
-      m_Hash: 333559584
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 722074246, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_9
-      m_Hash: 619087798
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1303756023, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_10
-      m_Hash: 509912343
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1233141496, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_0_11
-      m_Hash: 694392193
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1112148425, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
+      m_SpriteOverride: {fileID: 409643258, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
     m_FromMain: 0
-    m_EntryOverrideCount: 0
+    m_EntryOverrideCount: 4
   - m_Name: 039-Monster09_1
     m_Hash: 899647417
     m_CategoryList: []
     m_OverrideEntries:
     - m_Name: 039-Monster09_1_0
       m_Hash: 486036773
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -1067953557, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
       m_FromMain: 0
-      m_SpriteOverride: {fileID: -786097540, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
+      m_SpriteOverride: {fileID: -1067953557, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
     - m_Name: 039-Monster09_1_1
       m_Hash: 738158003
       m_Sprite: {fileID: 0}
@@ -95,320 +55,16 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: 915041698, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
     - m_Name: 039-Monster09_1_2
       m_Hash: 854995977
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1856987577, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_3
-      m_Hash: 99681439
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1832978027, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_4
-      m_Hash: 462786876
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1863499525, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_5
-      m_Hash: 747807146
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 881788694, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_6
-      m_Hash: 899411984
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 576371288, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_7
-      m_Hash: 43827334
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -759496185, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_8
-      m_Hash: 304340247
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -620084651, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_9
-      m_Hash: 623177089
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1209413801, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_10
-      m_Hash: 651739762
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1761124841, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_1_11
-      m_Hash: 299889380
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1743158066, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    m_FromMain: 0
-    m_EntryOverrideCount: 0
-  - m_Name: 039-Monster09_2
-    m_Hash: 748082691
-    m_CategoryList: []
-    m_OverrideEntries:
-    - m_Name: 039-Monster09_2_0
-      m_Hash: 515828604
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -189015866, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_1
-      m_Hash: 700046314
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 1213169445, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1213169445, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_2
-      m_Hash: 816876112
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 314273782, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_3
-      m_Hash: 129481414
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -23837068, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_4
-      m_Hash: 433270629
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 879574819, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_5
-      m_Hash: 785653747
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 556296714, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_6
-      m_Hash: 937250377
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 653977661, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_7
-      m_Hash: 14319327
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 95580179, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_8
-      m_Hash: 275080014
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 899206354, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_9
-      m_Hash: 660755416
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1347430611, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_10
-      m_Hash: 879586716
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 849349026, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_2_11
-      m_Hash: 57302282
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1394914807, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    m_FromMain: 0
-    m_EntryOverrideCount: 0
-  - m_Name: 039-Monster09_3
-    m_Hash: 462546581
-    m_CategoryList: []
-    m_OverrideEntries:
-    - m_Name: 039-Monster09_3_0
-      m_Hash: 528253259
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 409643258, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_1
-      m_Hash: 679195101
-      m_Sprite: {fileID: 0}
+    - m_Name: 039-Monster09_1_3
+      m_Hash: 99681439
+      m_Sprite: {fileID: 429160649, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 429160649, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_2
-      m_Hash: 829612135
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1873367222, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_3
-      m_Hash: 108384497
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 450006231, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_4
-      m_Hash: 403785042
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1247167596, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_5
-      m_Hash: 790001092
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1149382103, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_6
-      m_Hash: 908010622
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1294720813, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_7
-      m_Hash: 18355432
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -370183141, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_8
-      m_Hash: 296159609
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -921280232, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_9
-      m_Hash: 648034799
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -501782023, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_10
-      m_Hash: 215026425
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -694601351, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_3_11
-      m_Hash: 1003895407
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -587477740, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
     m_FromMain: 0
-    m_EntryOverrideCount: 0
-  - m_Name: 039-Monster09_4
-    m_Hash: 99971894
-    m_CategoryList: []
-    m_OverrideEntries:
-    - m_Name: 039-Monster09_4_0
-      m_Hash: 439588814
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -2021274382, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_1
-      m_Hash: 758425432
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 935567221, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_2
-      m_Hash: 876476130
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -772861486, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_3
-      m_Hash: 54183540
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -22613758, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_4
-      m_Hash: 492721111
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 479521319, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_5
-      m_Hash: 710501185
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 865346308, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_6
-      m_Hash: 860893947
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1191468631, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_7
-      m_Hash: 72811117
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1487382871, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_8
-      m_Hash: 350756860
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1408937182, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_9
-      m_Hash: 602877802
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -175758471, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_10
-      m_Hash: 285618752
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -399129730, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_4_11
-      m_Hash: 637600470
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1643655218, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    m_FromMain: 0
-    m_EntryOverrideCount: 0
-  - m_Name: 039-Monster09_5
-    m_Hash: 854737824
-    m_CategoryList: []
-    m_OverrideEntries:
-    - m_Name: 039-Monster09_5_0
-      m_Hash: 468844025
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1831396943, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_1
-      m_Hash: 754371951
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 1318173064, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_2
-      m_Hash: 905944277
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -2081617535, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_3
-      m_Hash: 49851459
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -954761650, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_4
-      m_Hash: 480000480
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -648707105, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_5
-      m_Hash: 731580790
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 401595241, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_6
-      m_Hash: 848451788
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -398405091, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_7
-      m_Hash: 93677658
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 65216597, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_8
-      m_Hash: 355104203
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1411618593, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_9
-      m_Hash: 573392221
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -1850878268, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_10
-      m_Hash: 700077349
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: 2110277707, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    - m_Name: 039-Monster09_5_11
-      m_Hash: 515728819
-      m_Sprite: {fileID: 0}
-      m_FromMain: 0
-      m_SpriteOverride: {fileID: -368110016, guid: fbb6e614e6196e041ba0e385d4fb9c39, type: 3}
-    m_FromMain: 0
-    m_EntryOverrideCount: 0
+    m_EntryOverrideCount: 4
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639322589450549695
+  m_ModificationHash: 639323112937513827
   m_Version: 1
