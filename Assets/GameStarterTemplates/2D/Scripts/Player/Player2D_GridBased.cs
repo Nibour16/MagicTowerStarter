@@ -71,8 +71,6 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
 
         _animController.IsUpdating = IsMoving;
         _animController.Input = MoveDirection2D;
-
-        _animController.UpdateAnimation();
     }
 
     protected override void OnMoveVelocityHandled(MovementResult result)

@@ -153,6 +153,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c9136424cd30224387f703d267999c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MotaCharacterAnimationController
+  update: 0
+  initialFaceDirection: 0
+  initialAnimationSpeed: 1
 --- !u!1 &1745550124079463559 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4877215146579372781, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
