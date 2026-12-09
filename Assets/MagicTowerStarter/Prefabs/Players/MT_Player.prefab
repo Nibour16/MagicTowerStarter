@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: gameplayUIRootPrefab
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 4373007160778346180, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      propertyPath: _animController
+      value: 
+      objectReference: {fileID: 8806942060345570771}
     - target: {fileID: 4877215146579372781, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
       propertyPath: m_Name
       value: MT_Player
@@ -76,6 +80,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6905140845105301229, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6384580464995485082}
+    - targetCorrespondingSourceObject: {fileID: 6905140845105301229, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8806942060345570771}
   m_SourcePrefab: {fileID: 100100000, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
 --- !u!1 &307886071833383047 stripped
 GameObject:
@@ -134,6 +141,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8806942060345570771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307886071833383047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c9136424cd30224387f703d267999c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MotaCharacterAnimationController
 --- !u!1 &1745550124079463559 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4877215146579372781, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}

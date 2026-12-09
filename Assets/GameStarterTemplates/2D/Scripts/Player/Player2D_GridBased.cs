@@ -11,6 +11,9 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
     [SerializeField] private string[] blockableLayers = { "Wall" };
     [SerializeField] private bool releaseCurrentCellOnMovingStart = false;
 
+    [Header("Mota Features")]
+    [SerializeField] private MotaCharacterAnimationController _animController;
+
     [HideInInspector] public GameObject deadEntity = null;
 
     private InputManager _inputManager;
@@ -25,6 +28,15 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
     protected override bool PauseInput => _inputManager.Pause;
 
     public override Vector2 MoveDirection2D => _movement.GetDirection(MoveInput);
+
+    public bool IsMoving 
+    {
+        get 
+        {
+            float threshold = 0.001f;
+            return Mathf.Abs(MoveInput.x) >= threshold || Mathf.Abs(MoveInput.y) >= threshold;
+        }
+    }
 
     private void OnEnable() 
     {
@@ -51,6 +63,16 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
         }
 
         _movement = new GridBasedMovement(gameObject, gridManager, blockableLayers);
+    }
+
+    protected override void OnMotionUpdate()
+    {
+        if (!_animController) return;
+
+        _animController.IsUpdating = IsMoving;
+        _animController.Input = MoveDirection2D;
+
+        _animController.UpdateAnimation();
     }
 
     protected override void OnMoveVelocityHandled(MovementResult result)
