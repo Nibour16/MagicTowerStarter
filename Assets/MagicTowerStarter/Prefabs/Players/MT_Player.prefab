@@ -8,10 +8,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 720684324810919035, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      propertyPath: gameplayUIRootPrefab
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 4877215146579372781, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
       propertyPath: m_Name
       value: MT_Player
       objectReference: {fileID: 0}
+    - target: {fileID: 7037499828544026552, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1389486354, guid: 73e6bee4a82a42f48aa420d8e8cc7baf, type: 3}
     - target: {fileID: 7979293185829589836, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -59,7 +67,73 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4877215146579372781, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
       insertIndex: 3
       addedObject: {fileID: 5690118595199539929}
+    - targetCorrespondingSourceObject: {fileID: 6905140845105301229, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4257972537675986406}
+    - targetCorrespondingSourceObject: {fileID: 6905140845105301229, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4034682679087445214}
+    - targetCorrespondingSourceObject: {fileID: 6905140845105301229, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6384580464995485082}
   m_SourcePrefab: {fileID: 100100000, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+--- !u!1 &307886071833383047 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6905140845105301229, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+  m_PrefabInstance: {fileID: 6599508222432876138}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4257972537675986406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307886071833383047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c29cff538c195c249b69c6f2236de67b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrary
+  m_Library: []
+  m_SpriteLibraryAsset: {fileID: 7108339969198208228, guid: e425dd0ebde00c147b0e0246f041fc73, type: 3}
+--- !u!114 &4034682679087445214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307886071833383047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed8b1ae4e4e52b34ea557c1c11e076fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteResolver
+  m_CategoryHash: 0.00000040954276
+  m_labelHash: 0.00000018011825
+  m_SpriteKey: 0
+  m_SpriteHash: 821154414
+--- !u!95 &6384580464995485082
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307886071833383047}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 501110e4aa2b31c4f846eb7c06973d41, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1745550124079463559 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4877215146579372781, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
