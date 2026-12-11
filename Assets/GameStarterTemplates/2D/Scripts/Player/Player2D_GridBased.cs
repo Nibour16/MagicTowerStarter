@@ -2,6 +2,8 @@ using UnityEngine;
 using UnityGameStarter.Gameplay.CharacterMovement;
 using UnityGameStarter.Gameplay.GridSystem;
 using UnityGameStarter.Gameplay.PlayerSystem;
+using UnityGameStarter.CommonData;
+using UnityGameStarter.TimerSystem;
 
 [RequireComponent(typeof(InputManager))]
 public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
@@ -16,8 +18,9 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
 
     [HideInInspector] public GameObject deadEntity = null;
 
+    private bool _isMoving;
+    private Timer _timer;
     private InputManager _inputManager;
-
     private GridBasedMovement _movement;
     public GridBasedMovement Movement => _movement;
 
@@ -27,14 +30,28 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
     protected override Vector2 MoveInput => _inputManager.Move;
     protected override bool PauseInput => _inputManager.Pause;
 
-    public override Vector2 MoveDirection2D => _movement.GetDirection(MoveInput);
+    public override Vector2 MoveDirection2D => _movement.FaceDirectionVector;
 
     public bool IsMoving 
     {
         get 
         {
+            if (_movement == null) return false;
+
             float threshold = 0.001f;
-            return Mathf.Abs(MoveInput.x) >= threshold || Mathf.Abs(MoveInput.y) >= threshold;
+            bool isMoving = Mathf.Abs(_movement.Velocity.x) > threshold 
+                || Mathf.Abs(_movement.Velocity.y) > threshold;
+
+            if (!isMoving && _isMoving)
+            {
+                _timer.Start(() => _isMoving = false);
+
+                if (isMoving) _timer.Cancel();
+            }
+            else if (isMoving)
+                _isMoving = true;
+
+            return _isMoving;
         }
     }
 
@@ -62,7 +79,13 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
             return;
         }
 
-        _movement = new GridBasedMovement(gameObject, gridManager, blockableLayers);
+        var faceDirection = _animController? _animController.InitialFaceDirection : MotaDirection.Down;
+
+        _movement = new GridBasedMovement(
+            gameObject, gridManager, blockableLayers, faceDirection.MotaToGeneral());
+
+        _timer = TimerManager.Instance.CreateTimer(
+            this, 0.01f, "Grid Player Movement", TimerType.Default, false);
     }
 
     protected override void OnMotionUpdate()
@@ -77,7 +100,7 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
     {
         if (_movement == null || !_movement.IsValidGrid()) return;
 
-        _movement.Move(MoveInput, moveSpeed * Time.deltaTime, IsPaused, releaseCurrentCellOnMovingStart);
+        _movement.Move(MoveInput, moveSpeed, Time.deltaTime, IsPaused, releaseCurrentCellOnMovingStart);
     }
 
     public void OnSnapped(string snappedLayer, Vector3Int gridID, Vector3Int coord)

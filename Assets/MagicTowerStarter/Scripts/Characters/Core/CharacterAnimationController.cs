@@ -11,7 +11,7 @@ public class MotaCharacterAnimationController : MonoBehaviour
     private static readonly int _speedHash = Animator.StringToHash("UpdateSpeed");
 
     [SerializeField] private bool update = false;
-    [SerializeField] private FaceDirectionType initialFaceDirection = FaceDirectionType.Down;
+    [SerializeField] private MotaDirection initialFaceDirection = MotaDirection.Down;
     [SerializeField, Min(0.1f)] private float initialAnimationSpeed = 1;
 
     private Animator _animator;
@@ -19,6 +19,7 @@ public class MotaCharacterAnimationController : MonoBehaviour
     private bool _isUpdating;
     private float _speed;
 
+    public MotaDirection InitialFaceDirection => initialFaceDirection;
     public Vector2 Input { set => _input = value; }
     public bool IsUpdating { set => _isUpdating = value; }
     public float Speed { set => _speed = value; }
@@ -28,19 +29,24 @@ public class MotaCharacterAnimationController : MonoBehaviour
         _animator = GetComponent<Animator>();
         
         _isUpdating = update;
-        _input = FaceDirection.GetFaceDirectionByType(initialFaceDirection);
+        _input = initialFaceDirection.EnumToVector2();
         _speed = initialAnimationSpeed;
+
+        SetAnimation();
     }
 
     private void Update() 
     {
         _animator.SetBool(_isUpdatingHash, _isUpdating);
-        
+
         if (_isUpdating)
-        {
-            _animator.SetFloat(_speedHash, _speed);
-            _animator.SetFloat(_inputXHash, _input.x);
-            _animator.SetFloat(_inputYHash, _input.y);
-        }
+            SetAnimation();
+    }
+
+    private void SetAnimation() 
+    {
+        _animator.SetFloat(_speedHash, _speed);
+        _animator.SetFloat(_inputXHash, _input.x);
+        _animator.SetFloat(_inputYHash, _input.y);
     }
 }
