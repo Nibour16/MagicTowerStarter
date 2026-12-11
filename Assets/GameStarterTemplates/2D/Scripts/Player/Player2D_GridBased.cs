@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityGameStarter.Gameplay.CharacterMovement;
 using UnityGameStarter.Gameplay.GridSystem;
 using UnityGameStarter.Gameplay.PlayerSystem;
-using UnityGameStarter.CommonData;
 using UnityGameStarter.TimerSystem;
 
 [RequireComponent(typeof(InputManager))]
