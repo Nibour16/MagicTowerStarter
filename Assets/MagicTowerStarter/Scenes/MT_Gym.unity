@@ -200,7 +200,7 @@ PrefabInstance:
       objectReference: {fileID: 1993258718}
     - target: {fileID: 8806942060345570771, guid: c60c061f5ecb74a4dac6506e014a8e70, type: 3}
       propertyPath: initialFaceDirection
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
