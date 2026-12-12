@@ -11,8 +11,9 @@ public enum MotaAttributeType
 [CreateAssetMenu(
     fileName = "New Character", menuName = "Mota Game Starter SO/Character Attributes")]
 public class CharacterAttributes : ScriptableObject
-{   
+{
     #region Keep track of all base attributes
+    [SerializeField] private string characterName;
     [SerializeField, Min(1)] private int hp = 100;
     [SerializeField, Min(0)] private int atk = 10;
     [SerializeField, Min(0)] private int def = 10;
@@ -20,13 +21,14 @@ public class CharacterAttributes : ScriptableObject
     #endregion
 
     #region Keep track of attribute tags
-    public readonly string hpTag = "Health";
-    public readonly string atkTag = "Attack";
-    public readonly string defTag = "Defense";
-    public readonly string goldTag = "Gold";
+    public const string hpTag = "Health";
+    public const string atkTag = "Attack";
+    public const string defTag = "Defense";
+    public const string goldTag = "Gold";
     #endregion
 
     #region Properties of all attributes
+    public string Name => characterName ?? name;
     public int HP
     {
         get => (int)Data.GetAttributeValue(hpTag);
@@ -70,7 +72,7 @@ public class CharacterAttributes : ScriptableObject
 
     protected virtual Dictionary<string, float> ExtraData { private get; set; }
 
-    public string AttributeTypeToName(MotaAttributeType type)
+    public static string AttributeTypeToName(MotaAttributeType type)
         => type switch
         {
             MotaAttributeType.HP => hpTag,

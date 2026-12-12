@@ -22,7 +22,7 @@ public static class DamageCalculator
         var dataA = attributesA.Data;
         var dataB = attributesB.Data;
 
-        int currentHealth = (int)dataA.GetAttributeValue(attributesA.hpTag);
+        int currentHealth = (int)dataA.GetAttributeValue(CharacterAttributes.hpTag);
         int currentTurnPast = 0;
         int damage = 0;
 
@@ -30,10 +30,10 @@ public static class DamageCalculator
         {
             if (++currentTurnPast > maxTurns) return _maxDamage;
 
-            int atkA = (int)dataA.GetAttributeValue(attributesA.atkTag);
-            int defA = (int)dataA.GetAttributeValue(attributesA.defTag);
-            int atkB = (int)dataB.GetAttributeValue(attributesB.atkTag);
-            int defB = (int)dataB.GetAttributeValue(attributesB.defTag);
+            int atkA = (int)dataA.GetAttributeValue(CharacterAttributes.atkTag);
+            int defA = (int)dataA.GetAttributeValue(CharacterAttributes.defTag);
+            int atkB = (int)dataB.GetAttributeValue(CharacterAttributes.atkTag);
+            int defB = (int)dataB.GetAttributeValue(CharacterAttributes.defTag);
 
             int turnDamage = GetDamageOnTurn(atkB, defA);
 

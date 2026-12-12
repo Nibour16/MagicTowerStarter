@@ -7,7 +7,7 @@ public class MotaEnemy : MotaCharacter, IGridCollideEvent
     {
         if (!other.TryGetComponent<MotaPlayer>(out var player)) return;
 
-        int damage = DamageCalculator.PredictBattleDamage(Attributes, player.Attributes);
+        var damage = GetPredictedDamage(player);
 
         if (player.Attributes.HP > damage)
         {
@@ -17,4 +17,7 @@ public class MotaEnemy : MotaCharacter, IGridCollideEvent
         else
             Debug.Log($"Unable to defeat {Attributes.name}");
     }
+
+    public int GetPredictedDamage(MotaPlayer player) 
+        => DamageCalculator.PredictBattleDamage(Attributes, player.Attributes);
 }

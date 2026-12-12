@@ -25,7 +25,7 @@ public class PlayerAttributeUI : MonoBehaviour
             return;
         }
 
-        _attributeName = _playerAttributes.AttributeTypeToName(attributeType);
+        _attributeName = CharacterAttributes.AttributeTypeToName(attributeType);
     }
 
     private void Update() 
