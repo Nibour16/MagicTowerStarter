@@ -1,13 +1,14 @@
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 using UnityGameStarter.Gameplay.UI.Menu;
 
 public class EnemyMenu : PauseMenuBehaviour
 {
     [SerializeField] private MotaPlayer ownerPlayer;
-    private readonly List<MotaEnemy> _enemies = new();
+    [SerializeField] private EnemyUIElement uiElementPrefab;
+    private EnemyCollection _collection;
+
+    private HashSet<EnemyUIElement> _uiElements = new();
 
     public override void Init()
     {
@@ -18,43 +19,41 @@ public class EnemyMenu : PauseMenuBehaviour
 
         if (!ownerPlayer)
             throw new System.ArgumentNullException("Owner Player is not defined");
+
+        _collection = new EnemyCollection(ownerPlayer);
     }
 
     public override void OnOpened()
     {
         base.OnOpened();
-        RefreshEnemyCollection();
+
+        _collection.RefreshEnemyCollection();
+        GenerateElements();
     }
 
     public override void OnClosed()
     {
         base.OnClosed();
-        _enemies.Clear();
+
+        _collection.Clear();
+        Clear();
     }
 
-    private void RefreshEnemyCollection() 
+    private void GenerateElements() 
     {
-        _enemies.Clear();
-
-        var enemies = FindObjectsByType<MotaEnemy>();
-
-        for(int i = 0; i < enemies.Length; i++) 
+        foreach (var enemy in _collection.Enemies) 
         {
-            var lastCheckedEnemy = i > 0? enemies[i - 1] : null;
-
-            if (!lastCheckedEnemy) 
-            {
-                _enemies.Add(enemies[i]);
-                continue;
-            }
-
-            if (lastCheckedEnemy.Attributes != enemies[i].Attributes)
-                _enemies.Add(enemies[i]);
+            var element = Instantiate(uiElementPrefab, transform);
+            element.Enemy = enemy;
+            _uiElements.Add(element);
         }
-
-        _enemies.Sort((a, b) => CompareTo(a,b));
     }
 
-    private int CompareTo(MotaEnemy a, MotaEnemy b)
-        => a.GetPredictedDamage(ownerPlayer).CompareTo(b.GetPredictedDamage(ownerPlayer));
+    private void Clear() 
+    {
+        foreach (var element in _uiElements)
+            Destroy(element);
+
+        _uiElements.Clear();
+    }
 }

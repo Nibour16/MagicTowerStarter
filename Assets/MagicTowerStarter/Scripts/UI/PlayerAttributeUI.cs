@@ -7,12 +7,8 @@ public class PlayerAttributeUI : MonoBehaviour
     [SerializeField] private MotaAttributeType attributeType;
 
     private CharacterAttributes _playerAttributes;
-    private string _attributeName;
-    private float _attributeValue;
-
     private TMP_Text _text;
-
-    private void SetUI(string name, float value) => _text.SetText($"{name}: {value}");
+    private AttributeUI _ui;
 
     private void Awake() 
     {
@@ -25,24 +21,11 @@ public class PlayerAttributeUI : MonoBehaviour
             return;
         }
 
-        _attributeName = CharacterAttributes.AttributeTypeToName(attributeType);
+        _ui = new AttributeUI(_text);
     }
 
-    private void Update() 
+    private void Update()
     {
-        if (!_playerAttributes || _attributeName == null) return;
-
-        float attribute = _playerAttributes.Data.GetAttributeValue(_attributeName, out bool found);
-
-        if (_attributeValue == attribute) return;
-
-        if (!found) 
-        {
-            Debug.LogError($"The attribute {_attributeName} is not found", this);
-            return;
-        }
-
-        _attributeValue = attribute;
-        SetUI(_attributeName, _attributeValue);
+        _ui.SetAttributesUI(_playerAttributes, attributeType);
     }
 }

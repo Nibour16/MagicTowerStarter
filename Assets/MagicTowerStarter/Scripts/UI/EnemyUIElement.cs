@@ -1,25 +1,28 @@
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityGameStarter.UI;
 
-public class EnemyUIElement : MonoBehaviour
+public class EnemyUIElement : UIBehaviour
 {
-    public void SetText(TMP_Text text, CharacterAttributes attributes, MotaAttributeType attributeType)
+    [SerializeField] private Image image;
+
+    public MotaEnemy Enemy { private get; set; }
+
+    public override void OnOpened()
     {
-        string attributeName = CharacterAttributes.AttributeTypeToName(attributeType);
-        float attributeValue = attributes.Data.GetAttributeValue(attributeName, out bool found);
+        if (!Enemy) return;
 
-        if (!found)
-        {
-            Debug.LogError($"The attribute {attributeName} is not found", this);
-            return;
-        }
+        var elements = GetComponentsInChildren<EnemyAttributeUI>();
 
-        text.SetText($"{attributeName}: {attributeValue}");
+        if (image)
+            image.sprite = Enemy.gameObject.GetComponentInChildren<SpriteRenderer>().sprite;
+
+        foreach (var element in elements)
+            element.SetText(Enemy);
     }
 
-    public void SetIcon(Image image, MotaEnemy enemy)
+    public override void OnClosed() 
     {
-        image.sprite = enemy.gameObject.GetComponentInChildren<SpriteRenderer>().sprite;
+        image.sprite = null;
     }
 }

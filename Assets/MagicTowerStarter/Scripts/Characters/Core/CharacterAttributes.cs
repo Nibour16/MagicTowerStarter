@@ -5,7 +5,7 @@ using UnityGameStarter.DataStructure;
 
 public enum MotaAttributeType
 {
-    HP, ATK, DEF, GOLD
+    HP, ATK, DEF, GOLD, Name
 }
 
 [CreateAssetMenu(
@@ -21,6 +21,7 @@ public class CharacterAttributes : ScriptableObject
     #endregion
 
     #region Keep track of attribute tags
+    public const string nameTag = "Name";
     public const string hpTag = "Health";
     public const string atkTag = "Attack";
     public const string defTag = "Defense";
@@ -79,6 +80,7 @@ public class CharacterAttributes : ScriptableObject
             MotaAttributeType.ATK => atkTag,
             MotaAttributeType.DEF => defTag,
             MotaAttributeType.GOLD => goldTag,
+            MotaAttributeType.Name => nameTag,
             _ => throw new NotImplementedException($"The type {type} does not have any name definition")
         };
 
