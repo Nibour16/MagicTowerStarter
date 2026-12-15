@@ -746,6 +746,9 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1519196516052798944}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5598337743541588415, guid: ce678cb4b970a7240abf2adaba3dfe51, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6157366548205420949}
     - targetCorrespondingSourceObject: {fileID: 8957073035149196538, guid: ce678cb4b970a7240abf2adaba3dfe51, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2175247835012645787}
@@ -763,6 +766,24 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6185240130025881059, guid: ce678cb4b970a7240abf2adaba3dfe51, type: 3}
   m_PrefabInstance: {fileID: 2259792744671757276}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &5975483972608528995 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5598337743541588415, guid: ce678cb4b970a7240abf2adaba3dfe51, type: 3}
+  m_PrefabInstance: {fileID: 2259792744671757276}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6157366548205420949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5975483972608528995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e080ea2b49b11454d96cf24e7fcaf81b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityGameStarter.Runtime::UnityGameStarter.Events.EventListenerRegister
+  printLog: 0
 --- !u!1 &7138645210869169958 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8957073035149196538, guid: ce678cb4b970a7240abf2adaba3dfe51, type: 3}
@@ -821,6 +842,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3778606927639972134}
     m_Modifications:
+    - target: {fileID: 2200198441270568961, guid: 21e88d2bf5e08264bbfb965e41e5afad, type: 3}
+      propertyPath: targetMenu
+      value: 
+      objectReference: {fileID: 7373781586217428322}
+    - target: {fileID: 2200198441270568961, guid: 21e88d2bf5e08264bbfb965e41e5afad, type: 3}
+      propertyPath: targetMenuName
+      value: MT_EnemyMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 2200198441270568961, guid: 21e88d2bf5e08264bbfb965e41e5afad, type: 3}
+      propertyPath: initialMenuOpenCloseState
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2842536531727622887, guid: 21e88d2bf5e08264bbfb965e41e5afad, type: 3}
       propertyPath: m_Name
       value: EnemyData
