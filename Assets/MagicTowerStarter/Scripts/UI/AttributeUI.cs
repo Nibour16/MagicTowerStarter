@@ -31,7 +31,7 @@ public class AttributeUI
 
     private void SetAttributesUI(string attributeName, float attributeValue, bool found) 
     {
-        if ((float)_attributeValue == attributeValue) return;
+        if (_attributeValue != null && (float)_attributeValue == attributeValue) return;
 
         if (!found)
         {
@@ -45,7 +45,7 @@ public class AttributeUI
 
     private void SetAttributesUI(string attributeValue) 
     {
-        if (((string)_attributeValue).Equals(attributeValue)) return;
+        if (_attributeValue != null && ((string)_attributeValue).Equals(attributeValue)) return;
 
         _attributeValue = attributeValue;
         _text.SetText((string)_attributeValue);

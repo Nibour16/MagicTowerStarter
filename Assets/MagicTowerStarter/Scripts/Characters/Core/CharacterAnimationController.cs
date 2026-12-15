@@ -31,20 +31,11 @@ public class MotaCharacterAnimationController : MonoBehaviour
         _isUpdating = update;
         _input = initialFaceDirection.EnumToVector2();
         _speed = initialAnimationSpeed;
-
-        SetAnimation();
     }
 
     private void Update() 
     {
         _animator.SetBool(_isUpdatingHash, _isUpdating);
-
-        if (_isUpdating)
-            SetAnimation();
-    }
-
-    private void SetAnimation() 
-    {
         _animator.SetFloat(_speedHash, _speed);
         _animator.SetFloat(_inputXHash, _input.x);
         _animator.SetFloat(_inputYHash, _input.y);
