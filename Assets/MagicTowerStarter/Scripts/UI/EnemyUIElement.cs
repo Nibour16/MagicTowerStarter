@@ -1,16 +1,21 @@
 using UnityEngine;
 using UnityEngine.UI;
-using UnityGameStarter.UI;
 
-public class EnemyUIElement : UIBehaviour
+public class EnemyUIElement : MonoBehaviour
 {
     [SerializeField] private Image image;
+    private bool _refreshed = false;
 
     public MotaEnemy Enemy { private get; set; }
 
-    public override void OnOpened()
+    private void Update()
     {
-        if (!Enemy) return;
+        Refresh();
+    }
+
+    private void Refresh() 
+    {
+        if (!enabled || _refreshed || !Enemy) return;
 
         var elements = GetComponentsInChildren<EnemyAttributeUI>();
 
@@ -19,10 +24,12 @@ public class EnemyUIElement : UIBehaviour
 
         foreach (var element in elements)
             element.SetText(Enemy);
+
+        _refreshed = true;
     }
 
-    public override void OnClosed() 
+    private void OnDisable()
     {
-        image.sprite = null;
+        _refreshed = false;
     }
 }

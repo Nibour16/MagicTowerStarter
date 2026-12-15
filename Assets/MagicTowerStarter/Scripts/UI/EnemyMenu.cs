@@ -1,8 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityGameStarter.Gameplay.UI.Menu;
 
-public class EnemyMenu : PauseMenuBehaviour
+public class EnemyMenu : MonoBehaviour
 {
     [SerializeField] private MotaPlayer ownerPlayer;
     [SerializeField] private EnemyUIElement uiElementPrefab;
@@ -12,10 +11,8 @@ public class EnemyMenu : PauseMenuBehaviour
 
     private readonly HashSet<EnemyUIElement> _uiElements = new();
 
-    public override void Init()
+    private void Awake()
     {
-        base.Init();
-
         if (!ownerPlayer)
             ownerPlayer = FindAnyObjectByType<MotaPlayer>();
 
@@ -25,20 +22,19 @@ public class EnemyMenu : PauseMenuBehaviour
         _collection = new EnemyCollection(ownerPlayer);
     }
 
-    public override void OnOpened()
+    private void OnEnable()
     {
-        base.OnOpened();
-
         _collection.RefreshEnemyCollection();
         GenerateElements();
     }
 
-    public override void OnClosed()
+    private void OnDisable()
     {
-        base.OnClosed();
+        foreach (var element in _uiElements)
+            Destroy(element.gameObject);
 
         _collection.Clear();
-        Clear();
+        _uiElements.Clear();
     }
 
     private void GenerateElements() 
@@ -49,13 +45,5 @@ public class EnemyMenu : PauseMenuBehaviour
             element.Enemy = enemy;
             _uiElements.Add(element);
         }
-    }
-
-    private void Clear() 
-    {
-        foreach (var element in _uiElements)
-            Destroy(element);
-
-        _uiElements.Clear();
     }
 }

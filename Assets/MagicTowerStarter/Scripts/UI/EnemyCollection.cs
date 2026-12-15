@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class EnemyCollection
@@ -19,18 +20,10 @@ public class EnemyCollection
 
         var enemies = Object.FindObjectsByType<MotaEnemy>();
 
-        for (int i = 0; i < enemies.Length; i++)
+        foreach(var enemy in enemies)
         {
-            var lastCheckedEnemy = i > 0 ? enemies[i - 1] : null;
-
-            if (!lastCheckedEnemy)
-            {
-                _enemies.Add(enemies[i]);
-                continue;
-            }
-
-            if (lastCheckedEnemy.Attributes != enemies[i].Attributes)
-                _enemies.Add(enemies[i]);
+            if (_enemies.Count <= 0 || !_enemies.Find((x) => x.Attributes == enemy.Attributes))
+                _enemies.Add(enemy);
         }
 
         _enemies.Sort((a, b) => CompareTo(a, b));
