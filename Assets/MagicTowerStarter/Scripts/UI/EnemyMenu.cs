@@ -6,9 +6,11 @@ public class EnemyMenu : PauseMenuBehaviour
 {
     [SerializeField] private MotaPlayer ownerPlayer;
     [SerializeField] private EnemyUIElement uiElementPrefab;
+    [SerializeField] private Transform content;
+
     private EnemyCollection _collection;
 
-    private HashSet<EnemyUIElement> _uiElements = new();
+    private readonly HashSet<EnemyUIElement> _uiElements = new();
 
     public override void Init()
     {
@@ -43,7 +45,7 @@ public class EnemyMenu : PauseMenuBehaviour
     {
         foreach (var enemy in _collection.Enemies) 
         {
-            var element = Instantiate(uiElementPrefab, transform);
+            var element = Instantiate(uiElementPrefab, content);
             element.Enemy = enemy;
             _uiElements.Add(element);
         }
