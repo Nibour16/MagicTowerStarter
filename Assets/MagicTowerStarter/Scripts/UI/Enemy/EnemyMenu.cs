@@ -8,8 +8,9 @@ public class EnemyMenu : MonoBehaviour
     [SerializeField] private Transform content;
 
     private EnemyCollection _collection;
-
     private readonly HashSet<EnemyUIElement> _uiElements = new();
+
+    public MotaPlayer OwnerPlayer => ownerPlayer;
 
     private void Awake()
     {

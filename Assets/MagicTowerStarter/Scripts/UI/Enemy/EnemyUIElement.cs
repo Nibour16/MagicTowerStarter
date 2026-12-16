@@ -17,7 +17,7 @@ public class EnemyUIElement : MonoBehaviour
     {
         if (!enabled || _refreshed || !Enemy) return;
 
-        var elements = GetComponentsInChildren<EnemyAttributeUI>();
+        var elements = GetComponentsInChildren<IEnemyAttributeUI>();
 
         if (image)
             image.sprite = Enemy.gameObject.GetComponentInChildren<SpriteRenderer>().sprite;

@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 [RequireComponent(typeof(TMP_Text))]
-public class EnemyAttributeUI : MonoBehaviour
+public class EnemyAttributeUI : MonoBehaviour, IEnemyAttributeUI
 {
     [SerializeField] private MotaAttributeType attributeType;
 

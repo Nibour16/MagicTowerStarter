@@ -29,6 +29,9 @@ public class AttributeUI
         }
     }
 
+    public void SetAttributesUI(string attributeName, float attributeValue)
+        => SetAttributesUI(attributeName, attributeValue, true);
+
     private void SetAttributesUI(string attributeName, float attributeValue, bool found) 
     {
         if (_attributeValue != null && (float)_attributeValue == attributeValue) return;
