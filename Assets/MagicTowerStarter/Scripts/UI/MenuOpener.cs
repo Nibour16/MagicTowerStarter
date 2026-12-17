@@ -2,52 +2,25 @@ using UnityEngine;
 using UnityGameStarter.UI;
 using UnityGameStarter.UI.Button;
 
-public enum InitialMenuOpenCloseState 
-{
-    Default,
-    AlwaysOpen,
-    AlwaysClose
-}
-
 public class MenuOpener : ButtonBehaviour
 {
     [SerializeField] private RectTransform targetMenu;
-    [SerializeField] private InitialMenuOpenCloseState initialMenuOpenCloseState;
+    public RectTransform TargetMenu => targetMenu;
 
-    private void OnEnable() 
+    private MenuSelector _menuSelector;
+
+    private void Awake()
     {
-        switch (initialMenuOpenCloseState) 
-        {
-            case InitialMenuOpenCloseState.AlwaysOpen:
-                OpenMenu();
-                break;
-            case InitialMenuOpenCloseState.AlwaysClose:
-                CloseMenu();
-                break;
-        }
+        _menuSelector = GetComponentInParent<MenuSelector>();
     }
 
     public override void OnButtonClick<T>(T eventData)
     {
+        if (!_menuSelector) return;
+        
         if (targetMenu.gameObject.activeSelf)
-            CloseMenu();
+            _menuSelector.Close(targetMenu);
         else
-            OpenMenu();
-    }
-
-    private void OpenMenu()
-    {
-        if (UIController.Instance.TryGetUI<RectTransform>(OwnerRoot, targetMenu.name, out var ui))
-            UIController.Instance.OpenUI(OwnerRoot, ui);
-        else
-            targetMenu.gameObject.SetActive(true);
-    }
-
-    private void CloseMenu() 
-    {
-        if (UIController.Instance.TryGetUI<RectTransform>(OwnerRoot, targetMenu.name, out var ui))
-            UIController.Instance.CloseUI(OwnerRoot, ui);
-        else
-            targetMenu.gameObject.SetActive(false);
+            _menuSelector.Open(targetMenu);
     }
 }
