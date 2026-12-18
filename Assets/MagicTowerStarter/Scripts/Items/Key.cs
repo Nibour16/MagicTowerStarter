@@ -7,13 +7,13 @@ public class Key : BaseItem, IGridCollideEvent
 {
     public void OnHit(GameObject other)
     {
-        if (!other.TryGetComponent<PlayerController>(out var player)) return;
+        if (!other.TryGetComponent<MotaPlayer>(out var player)) return;
 
-        var inventory = player.GameplayUIRoot.GetComponentInChildren<Inventory>(true);
+        var inventory = player.Inventory;
 
         if (!inventory) return;
 
-        inventory.AddItem(this, out _);
+        inventory.AddItem(Data, out _);
 
         Destroy(gameObject);
     }
