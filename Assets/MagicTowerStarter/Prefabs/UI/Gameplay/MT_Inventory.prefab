@@ -251,7 +251,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d463d91ec52e381468f66f2f6a7e7a35, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityGameStarter.Runtime.Gameplay::UnityGameStarter.Gameplay.Item.InventoryUI
-  pauseGame: 1
+  pauseGame: 0
   inventory: {fileID: 101102521498581398}
   uiPrefab: {fileID: 7542819891589148472, guid: 7803de04878f56c41a55410994ba0508, type: 3}
   content: {fileID: 5970372926515165425}

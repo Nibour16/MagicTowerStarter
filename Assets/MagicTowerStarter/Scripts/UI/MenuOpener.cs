@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityGameStarter.UI;
 using UnityGameStarter.UI.Button;
 
 public class MenuOpener : ButtonBehaviour
