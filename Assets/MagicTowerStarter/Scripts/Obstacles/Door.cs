@@ -17,7 +17,7 @@ public class Door : MonoBehaviour, IGridCollideEvent
 
     public void OnHit(GameObject other)
     {
-        if (!other.TryGetComponent<MotaPlayer>(out var player)) return;
+        if (_isOpening || !other.TryGetComponent<MotaPlayer>(out var player)) return;
 
         if (requiredKey == null || player.Inventory.GetItemCount(requiredKey) >= requiredNumber) 
         {

@@ -307,3 +307,4 @@ MonoBehaviour:
     itemNumber: {fileID: 3989571305587194724}
     description: {fileID: 0}
     icon: {fileID: 7480663583310780976}
+  initialColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
