@@ -1,9 +1,10 @@
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.U2D.Animation;
 
 [RequireComponent(typeof(Animator))]
 [RequireComponent(typeof(SpriteResolver))]
-public class MotaCharacterAnimationController : MonoBehaviour
+public class EntityAnimationController : MonoBehaviour
 {
     private static readonly int _isUpdatingHash = Animator.StringToHash("IsUpdating");
     private static readonly int _inputXHash = Animator.StringToHash("InputX");
@@ -21,9 +22,9 @@ public class MotaCharacterAnimationController : MonoBehaviour
 
     public MotaDirection InitialFaceDirection => initialFaceDirection;
     public Vector2 Input { set => _input = value; }
-    public bool IsUpdating { set => _isUpdating = value; }
+    public bool IsUpdating { get => _isUpdating;  set => _isUpdating = value; }
     public float Speed { set => _speed = value; }
-
+    
     private void Awake() 
     {
         _animator = GetComponent<Animator>();
@@ -35,9 +36,33 @@ public class MotaCharacterAnimationController : MonoBehaviour
 
     private void Update() 
     {
+        if (gameObject.IsDestroying()) return;
+        
         _animator.SetBool(_isUpdatingHash, _isUpdating);
         _animator.SetFloat(_speedHash, _speed);
         _animator.SetFloat(_inputXHash, _input.x);
         _animator.SetFloat(_inputYHash, _input.y);
+    }
+
+    public AnimatorStateInfo GetStateInfo(int layer) => _animator.GetCurrentAnimatorStateInfo(layer);
+
+    public void Play(int stateNameHash, int layer, float normalizedTime) 
+    {
+        _animator.Play(stateNameHash, layer, normalizedTime);
+    }
+
+    public void Play(int stateNameHash, int layer) 
+    {
+        _animator.Play(stateNameHash, layer);
+    }
+
+    public void Play(int stateNameHash)
+    {
+        _animator.Play(stateNameHash);
+    }
+
+    private void OnDestroy()
+    {
+        _animator.SetFloat(_speedHash, 0);
     }
 }

@@ -13,7 +13,7 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
     [SerializeField] private bool releaseCurrentCellOnMovingStart = false;
 
     [Header("Mota Features")]
-    [SerializeField] private MotaCharacterAnimationController _animController;
+    [SerializeField] private EntityAnimationController animController;
 
     [HideInInspector] public GameObject deadEntity = null;
 
@@ -78,7 +78,7 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
             return;
         }
 
-        var faceDirection = _animController? _animController.InitialFaceDirection : MotaDirection.Down;
+        var faceDirection = animController? animController.InitialFaceDirection : MotaDirection.Down;
 
         _movement = new GridBasedMovement(
             gameObject, gridManager, blockableLayers, faceDirection.MotaToGeneral());
@@ -89,10 +89,16 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
 
     protected override void OnMotionUpdate()
     {
-        if (!_animController) return;
+        if (!animController) return;
 
-        _animController.IsUpdating = IsMoving;
-        _animController.Input = MoveDirection2D;
+        if (IsPaused) 
+        {
+            animController.IsUpdating = false;
+            return;
+        }
+
+        animController.IsUpdating = IsMoving;
+        animController.Input = MoveDirection2D;
     }
 
     protected override void OnMoveVelocityHandled(MovementResult result)

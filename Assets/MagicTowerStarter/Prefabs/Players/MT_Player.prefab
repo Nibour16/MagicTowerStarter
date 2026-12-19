@@ -59,6 +59,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 4373007160778346180, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
+      propertyPath: animController
+      value: 
+      objectReference: {fileID: 8806942060345570771}
+    - target: {fileID: 4373007160778346180, guid: 537a0ec81ecd79c499c8710b107afc9f, type: 3}
       propertyPath: _animController
       value: 
       objectReference: {fileID: 8806942060345570771}
