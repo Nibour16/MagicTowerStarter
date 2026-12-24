@@ -12,6 +12,7 @@ public class MotaEnemy : MotaCharacter, IGridCollideEvent
         if (player.Attributes.HP > damage)
         {
             player.OnDamageReceived(damage);
+            player.Attributes.GOLD += Attributes.GOLD;
             Die();
         }
         else

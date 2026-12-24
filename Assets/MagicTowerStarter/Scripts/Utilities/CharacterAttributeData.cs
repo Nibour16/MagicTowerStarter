@@ -37,5 +37,13 @@ public class CharacterAttributeData
 
         _attributes[name] = value;
         return true;
-    }   
+    }
+    
+    public bool AddAttributeValue(string name, float value)
+    {
+        if (!_attributes.ContainsKey(name)) return false;
+
+        return SetAttributeValue(name, _attributes[name] + value);
+    }
 }
+        

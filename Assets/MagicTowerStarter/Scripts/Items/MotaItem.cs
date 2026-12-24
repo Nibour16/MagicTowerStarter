@@ -1,9 +1,8 @@
 using UnityEngine;
 using UnityGameStarter.Gameplay.GridSystem;
 using UnityGameStarter.Gameplay.Item;
-using UnityGameStarter.Gameplay.PlayerSystem;
 
-public class Key : BaseItem, IGridCollideEvent
+public class MotaItem : BaseItem, IGridCollideEvent
 {
     public void OnHit(GameObject other)
     {
