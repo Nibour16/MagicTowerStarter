@@ -15,6 +15,8 @@ public class EntityAnimationController : MonoBehaviour
 
     private Animator _animator;
     private SpriteResolver _resolver;
+    private MotaDirection _initialFaceDirection;
+    private bool _initializedFaceDirection = false;
     private Vector2 _input;
     private bool _isUpdating;
     private float _speed;
@@ -23,9 +25,12 @@ public class EntityAnimationController : MonoBehaviour
     {
         get 
         {
-            int category = int.Parse(_resolver.GetCategory());
+            if (_initializedFaceDirection) return _initialFaceDirection;
 
-            return category switch
+            int category = int.Parse(_resolver.GetCategory());
+            _initializedFaceDirection = true;
+
+            return _initialFaceDirection = category switch
             {
                 1 => MotaDirection.Left,
                 2 => MotaDirection.Right,
