@@ -6,10 +6,12 @@ public class AttributeUI
 {
     private readonly TMP_Text _text;
     private object _attributeValue;
+    private readonly float _maxValue;
 
-    public AttributeUI(TMP_Text text) 
+    public AttributeUI(TMP_Text text, float maxValue = 9999999) 
     {
         _text = text;
+        _maxValue = maxValue;
     }
 
     public void SetAttributesUI(CharacterAttributes attributes, MotaAttributeType type)
@@ -43,7 +45,11 @@ public class AttributeUI
         }
 
         _attributeValue = attributeValue;
-        _text.SetText($"{attributeName}: {(float)_attributeValue}");
+
+        if (attributeValue < _maxValue)
+            _text.SetText($"{attributeName}: {(float)_attributeValue}");
+        else
+            _text.SetText($"{attributeName}: ? ? ?");
     }
 
     private void SetAttributesUI(string attributeValue) 

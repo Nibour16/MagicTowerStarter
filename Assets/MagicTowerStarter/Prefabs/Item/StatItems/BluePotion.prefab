@@ -106,4 +106,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MotaStatItem
   statType: 0
-  value: 500
+  value: 400

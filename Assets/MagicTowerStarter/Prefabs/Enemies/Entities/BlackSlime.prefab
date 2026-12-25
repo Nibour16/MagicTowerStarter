@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4995382518737786925
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1432129203617694065, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: initialFaceDirection
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2073698319988927689, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_Name
+      value: BlackSlime
+      objectReference: {fileID: 0}
+    - target: {fileID: 2636019757649095043, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_SpriteHash
+      value: 135562867
+      objectReference: {fileID: 0}
+    - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_labelHash
+      value: 0.00000018011825
+      objectReference: {fileID: 0}
+    - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_SpriteHash
+      value: 20708160
+      objectReference: {fileID: 0}
+    - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_CategoryHash
+      value: 0.00000040954276
+      objectReference: {fileID: 0}
+    - target: {fileID: 2920293834132347332, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: initialFaceDirection
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3387071405838880130, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: stat
+      value: 
+      objectReference: {fileID: 11400000, guid: 01b0e62f18f0ae643a2f2fd1d6a9fdd6, type: 2}
+    - target: {fileID: 3387071405838880130, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: attributes
+      value: 
+      objectReference: {fileID: 11400000, guid: eebe129925319c74f8070442592c9618, type: 2}
+    - target: {fileID: 4594587930300711804, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1303596225, guid: ace2c38c3e09e4e4593a057d1afabdca, type: 3}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6955254048822749672, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_SpriteLibraryAsset
+      value: 
+      objectReference: {fileID: 7108339969198208228, guid: 1a0b237d53cdfd4428818a9612d576b7, type: 3}
+    - target: {fileID: 8009161131862895350, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1574660450, guid: ace2c38c3e09e4e4593a057d1afabdca, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}

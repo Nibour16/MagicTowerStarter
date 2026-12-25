@@ -10,11 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2073698319988927689, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_Name
-      value: Bat
+      value: BlueMage
+      objectReference: {fileID: 0}
+    - target: {fileID: 2636019757649095043, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_SpriteHash
+      value: 821154414
       objectReference: {fileID: 0}
     - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_labelHash
-      value: 0.00000018011825
+      value: 1.9416917e-33
       objectReference: {fileID: 0}
     - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_SpriteHash
@@ -22,7 +26,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2887884658361299108, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_CategoryHash
-      value: 0.00000040954276
+      value: 1.2985474e-36
       objectReference: {fileID: 0}
     - target: {fileID: 2920293834132347332, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: initialFaceDirection
@@ -35,7 +39,11 @@ PrefabInstance:
     - target: {fileID: 3387071405838880130, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: attributes
       value: 
-      objectReference: {fileID: 11400000, guid: 77c7c200c4a6a9347bca5a6751979f7d, type: 2}
+      objectReference: {fileID: 11400000, guid: a2b6f877af1112c4b871401553ec3f37, type: 2}
+    - target: {fileID: 4594587930300711804, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1752340514, guid: 22c5af2aaf5b30b439450841ffaf0cb6, type: 3}
     - target: {fileID: 6223391737895021372, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -76,34 +84,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6955254048822749672, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
+      propertyPath: m_SpriteLibraryAsset
+      value: 
+      objectReference: {fileID: 7108339969198208228, guid: 9a1b579d1c9a2f642aba8311d7a1d6bc, type: 3}
     - target: {fileID: 8009161131862895350, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -650219449, guid: 981361c638f6f964d90e7b9732f7723d, type: 3}
+      objectReference: {fileID: 2021144641, guid: ace2c38c3e09e4e4593a057d1afabdca, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7863426106811713352, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
-      insertIndex: 2
-      addedObject: {fileID: 5719448207161356904}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
---- !u!1 &2914859815023173477 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7863426106811713352, guid: b416f28df4ef6de4cad509215b2ab174, type: 3}
-  m_PrefabInstance: {fileID: 4995382518737786925}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &5719448207161356904
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2914859815023173477}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c29cff538c195c249b69c6f2236de67b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrary
-  m_Library: []
-  m_SpriteLibraryAsset: {fileID: 7108339969198208228, guid: d015a3b7e002328458ea104079c20341, type: 3}

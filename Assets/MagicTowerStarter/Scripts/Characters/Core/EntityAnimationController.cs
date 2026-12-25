@@ -1,4 +1,3 @@
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.U2D.Animation;
 
@@ -12,15 +11,30 @@ public class EntityAnimationController : MonoBehaviour
     private static readonly int _speedHash = Animator.StringToHash("UpdateSpeed");
 
     [SerializeField] private bool update = false;
-    [SerializeField] private MotaDirection initialFaceDirection = MotaDirection.Down;
     [SerializeField, Min(0.1f)] private float initialAnimationSpeed = 1;
 
     private Animator _animator;
+    private SpriteResolver _resolver;
     private Vector2 _input;
     private bool _isUpdating;
     private float _speed;
 
-    public MotaDirection InitialFaceDirection => initialFaceDirection;
+    public MotaDirection InitialFaceDirection 
+    {
+        get 
+        {
+            int category = int.Parse(_resolver.GetCategory());
+
+            return category switch
+            {
+                1 => MotaDirection.Left,
+                2 => MotaDirection.Right,
+                3 => MotaDirection.Up,
+                _ => MotaDirection.Down,
+            };
+        }
+    }
+
     public Vector2 Input { set => _input = value; }
     public bool IsUpdating { get => _isUpdating;  set => _isUpdating = value; }
     public float Speed { set => _speed = value; }
@@ -28,9 +42,10 @@ public class EntityAnimationController : MonoBehaviour
     private void Awake() 
     {
         _animator = GetComponent<Animator>();
-        
+        _resolver = GetComponent<SpriteResolver>();
+
         _isUpdating = update;
-        _input = initialFaceDirection.EnumToVector2();
+        _input = InitialFaceDirection.EnumToVector2();
         _speed = initialAnimationSpeed;
     }
 
