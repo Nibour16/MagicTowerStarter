@@ -266,7 +266,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 13981706766320908, guid: c14a149073e14b4429c9144cb0b15c9d, type: 3}
       propertyPath: levelName
-      value: MT_Gym
+      value: MT_Floor-0_1_0
       objectReference: {fileID: 0}
     - target: {fileID: 914943392107409562, guid: c14a149073e14b4429c9144cb0b15c9d, type: 3}
       propertyPath: m_Name

@@ -3118,9 +3118,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3761364366357598053, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3761364366357598053, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -5.5
+      objectReference: {fileID: 0}
     - target: {fileID: 5906684544133377602, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
       propertyPath: m_Name
       value: Map
+      objectReference: {fileID: 0}
+    - target: {fileID: 6840551681758021097, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6840551681758021097, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.5
       objectReference: {fileID: 0}
     - target: {fileID: 8359714736351575823, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
       propertyPath: m_TileSpriteArray.Array.size
