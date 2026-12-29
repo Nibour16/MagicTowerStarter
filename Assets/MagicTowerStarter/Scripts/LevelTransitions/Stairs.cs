@@ -4,7 +4,7 @@ public class Stairs : MonoBehaviour
 {
     [SerializeField] private bool isUpStair = true;
 
-    protected virtual void OnTriggerEnter2D(Collider2D other)
+    protected virtual void Trigger(GameObject other)
     {
         if (!other.TryGetComponent<MotaPlayer>(out _)) return;
         

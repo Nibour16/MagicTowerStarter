@@ -75,7 +75,7 @@ public class MagicTowerManager : Singleton<MagicTowerManager>
 
         string floorName = CurrentFloorName(_currentFloorId);
         
-        if (SceneFacade.Instance.IsSceneValid(SceneFacade.Instance.GetSceneByName(floorName)))
+        if (SceneFacade.Instance.IsSceneNameValid(floorName))
         {
             GameManager.Instance.NextLevel(floorName);
             _passedFloors.Add(new MotaFloor(_currentTowerName, _currentFloorId));
