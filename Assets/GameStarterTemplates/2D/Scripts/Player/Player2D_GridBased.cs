@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityGameStarter.CommonData;
 using UnityGameStarter.Gameplay.CharacterMovement;
 using UnityGameStarter.Gameplay.GridSystem;
 using UnityGameStarter.Gameplay.PlayerSystem;
@@ -81,7 +82,7 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
         var faceDirection = animController? animController.InitialFaceDirection : MotaDirection.Down;
 
         _movement = new GridBasedMovement(
-            gameObject, gridManager, blockableLayers, faceDirection.MotaToGeneral());
+            gameObject, gridManager, blockableLayers, faceDirection.MotaToGeneral().EnumTo3D());
 
         _timer = TimerManager.Instance.CreateTimer(
             this, 0.01f, "Grid Player Movement", TimerType.Default, false);

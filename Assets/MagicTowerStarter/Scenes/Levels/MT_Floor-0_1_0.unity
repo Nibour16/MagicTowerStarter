@@ -7534,12 +7534,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1248426525114387919, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
       propertyPath: specialSnappables.Array.size
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1248426525114387919, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
       propertyPath: specialSnappables.Array.data[0].entity
       value: 
       objectReference: {fileID: 1955717100}
+    - target: {fileID: 1248426525114387919, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
+      propertyPath: specialSnappables.Array.data[0].targetLayer
+      value: Default
+      objectReference: {fileID: 0}
     - target: {fileID: 3761364366357598053, guid: 9e700c080e97e2a4996fbe85c13d5c39, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.5

@@ -3260,6 +3260,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4958220939787702898, guid: 238599dadd59f294fa4ba1157a69b46a, type: 3}
   m_PrefabInstance: {fileID: 1882968843418097563}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &8423206287467935651 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7981675217192525880, guid: 238599dadd59f294fa4ba1157a69b46a, type: 3}
+  m_PrefabInstance: {fileID: 1882968843418097563}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6869143384462137373
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3274,12 +3279,12 @@ PrefabInstance:
       objectReference: {fileID: 2162688368129122639}
     - target: {fileID: -3600816137957714478, guid: 48320f8f536c5e34c88faa3a010e7ae1, type: 3}
       propertyPath: specialSnappables.Array.size
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: -3600816137957714478, guid: 48320f8f536c5e34c88faa3a010e7ae1, type: 3}
       propertyPath: specialSnappables.Array.data[0].entity
       value: 
-      objectReference: {fileID: 2177688370165136687}
+      objectReference: {fileID: 8423206287467935651}
     - target: {fileID: -3600816137957714478, guid: 48320f8f536c5e34c88faa3a010e7ae1, type: 3}
       propertyPath: specialSnappables.Array.data[1].entity
       value: 

@@ -1,10 +1,11 @@
 using UnityEngine;
+using UnityGameStarter.Gameplay.GridSystem;
 
-public class Stairs : MonoBehaviour
+public class Stairs : MonoBehaviour, IGridTriggerEvent
 {
     [SerializeField] private bool isUpStair = true;
 
-    protected virtual void Trigger(GameObject other)
+    public virtual void OnTriggered(GameObject other)
     {
         if (!other.TryGetComponent<MotaPlayer>(out _)) return;
         
