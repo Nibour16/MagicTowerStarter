@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityGameStarter.Gameplay.CharacterMovement;
+using UnityGameStarter.Gameplay.GridSystem;
 using UnityGameStarter.Gameplay.Item;
 
 [System.Serializable]
@@ -8,11 +10,13 @@ public class InitialItem
     [Min(0)] public int value;
 }
 
+[RequireComponent(typeof(Player2D_GridBased))]
 public class MotaPlayer : MotaCharacter
 {
     [SerializeField] private InitialItem[] initialItems;
     [SerializeField] private Inventory inventory;
 
+    public GridBasedMovement Movement => GetComponent<Player2D_GridBased>().Movement;
     public Inventory Inventory => inventory;
 
     private void Start() 

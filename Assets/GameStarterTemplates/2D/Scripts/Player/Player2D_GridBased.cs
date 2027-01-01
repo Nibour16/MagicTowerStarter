@@ -1,15 +1,16 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityGameStarter.CommonData;
 using UnityGameStarter.Gameplay.CharacterMovement;
 using UnityGameStarter.Gameplay.GridSystem;
 using UnityGameStarter.Gameplay.PlayerSystem;
+using UnityGameStarter.SceneManagement;
 using UnityGameStarter.TimerSystem;
 
 [RequireComponent(typeof(InputManager))]
 public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
 {
     [Header("Grid")]
-    [SerializeField] private SnappableGridManager gridManager;
     [SerializeField] private string[] blockableLayers = { "Wall" };
     [SerializeField] private bool releaseCurrentCellOnMovingStart = false;
 
@@ -21,8 +22,20 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
     private bool _isMoving;
     private Timer _timer;
     private InputManager _inputManager;
+    private SnappableGridManager _gridManager;
     private GridBasedMovement _movement;
     public GridBasedMovement Movement => _movement;
+
+    private SnappableGridManager GridManager 
+    {
+        get 
+        {
+            if (!_gridManager)
+                _gridManager = FindAnyObjectByType<SnappableGridManager>();
+
+            return _gridManager;
+        }    
+    }
 
     protected override Transform ControlSource => transform;
     protected override bool UseControlRotation => false;
@@ -72,17 +85,7 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
     protected override void OnInitialized()
     {
         _inputManager = GetComponent<InputManager>();
-
-        if (!gridManager) 
-        {
-            Debug.LogError("GridManager is not setup");
-            return;
-        }
-
-        var faceDirection = animController? animController.InitialFaceDirection : MotaDirection.Down;
-
-        _movement = new GridBasedMovement(
-            gameObject, gridManager, blockableLayers, faceDirection.MotaToGeneral().EnumTo3D());
+        SceneFacade.Instance.BindSceneLoaded(InitializeGridMovement);
 
         _timer = TimerManager.Instance.CreateTimer(
             this, 0.01f, "Grid Player Movement", TimerType.Default, false);
@@ -100,6 +103,29 @@ public class Player2D_GridBased : BasePlayerMovement, IGridSnappable
 
         animController.IsUpdating = IsMoving;
         animController.Input = MoveDirection2D;
+    }
+
+    private void InitializeGridMovement(Scene scene, LoadSceneMode mode) 
+    {
+        if (scene != SceneFacade.Instance.ActiveScene) return;
+
+        var gridManager = GridManager;
+
+        if (!gridManager)
+        {
+            Debug.LogError("GridManager is not setup");
+            return;
+        }
+
+        if (_movement == null) 
+        {
+            var faceDirection = animController ? animController.InitialFaceDirection : MotaDirection.Down;
+
+            _movement = new GridBasedMovement(
+                gameObject, gridManager, blockableLayers, faceDirection.MotaToGeneral().EnumTo3D());
+        }
+        else
+            _movement.SetToGrid(gridManager, blockableLayers);
     }
 
     protected override void OnMoveVelocityHandled(MovementResult result)

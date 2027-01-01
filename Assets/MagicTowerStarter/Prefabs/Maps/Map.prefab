@@ -3372,7 +3372,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UnityGameStarter.Gameplay.Object.RootGameObject
   alwaysUnbindFromParent: 0
-  dontDestroyOnLoad: 1
+  dontDestroyOnLoad: 0
   isStatic: 1
 --- !u!1001 &8141434292765826327
 PrefabInstance:

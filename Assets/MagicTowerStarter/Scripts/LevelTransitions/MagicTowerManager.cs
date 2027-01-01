@@ -37,6 +37,8 @@ public class MagicTowerManager : Singleton<MagicTowerManager>
     private Vector3Int _lastFloorId;
     private Vector3Int _currentFloorId;
     private bool _canRecordLastFloor = true;
+    private bool _wasGoUpdateStair = false;
+    public bool WasGoUpdateStair => _wasGoUpdateStair;
 
     public string CurrentFloorName(Vector3Int floorId) 
         => $"{_currentTowerName}-{floorId.x}_{floorId.y}_{floorId.z}";
@@ -71,6 +73,7 @@ public class MagicTowerManager : Singleton<MagicTowerManager>
     {
         RecordLastFloor();
 
+        _wasGoUpdateStair = _currentFloorId.y < floorId.y;
         _currentFloorId = floorId;
 
         string floorName = CurrentFloorName(_currentFloorId);
